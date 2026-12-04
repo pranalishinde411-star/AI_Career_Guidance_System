@@ -1,0 +1,28 @@
+job_role,job_description
+Data Scientist,"
+        Required skills: Python, Machine Learning, Statistics,
+        Pandas, NumPy, SQL, Data Visualization.
+        Responsibilities: Analyze data, build predictive models,
+        and generate business insights.
+        "
+Python Developer,"
+        Required skills: Python, OOP, SQL, Django, Flask,
+        REST API, Git.
+        Responsibilities: Develop applications, write clean code,
+        and maintain software systems.
+        "
+Machine Learning Engineer,"
+        Required skills: Python, Machine Learning, TensorFlow,
+        Scikit-learn, Deep Learning, Data Processing.
+        Responsibilities: Build, train, and deploy ML models.
+        "
+Web Developer,"
+        Required skills: HTML, CSS, JavaScript, React,
+        Node.js, Git.
+        Responsibilities: Develop and maintain web applications.
+        "
+Data Analyst,"
+        Required skills: Python, SQL, Excel, Power BI,
+        Statistics, Data Visualization.
+        Responsibilities: Analyze datasets and prepare reports.
+        "
