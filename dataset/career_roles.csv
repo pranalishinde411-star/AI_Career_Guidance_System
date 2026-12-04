@@ -1,0 +1,11 @@
+job_role,required_skills,education,description
+Data Scientist,"Python, SQL, Machine Learning, Statistics, Pandas, NumPy",Bachelors or Masters in relevant field,Analyze data and build predictive models
+Data Analyst,"Python, SQL, Excel, Power BI, Statistics",Bachelors degree,Analyze data and create business reports
+Machine Learning Engineer,"Python, Machine Learning, TensorFlow, Scikit-learn, Deep Learning",Bachelors or Masters in relevant field,Develop and deploy machine learning models
+Python Developer,"Python, OOP, Django, Flask, SQL, Git",Bachelors degree,Develop Python-based applications
+Software Developer,"C++, Java, Python, Data Structures, Algorithms, Git",Bachelors degree,Design and develop software applications
+Web Developer,"HTML, CSS, JavaScript, React, Node.js",Bachelors degree,Build and maintain websites
+AI Engineer,"Python, Artificial Intelligence, Machine Learning, Deep Learning, NLP",Bachelors or Masters in relevant field,Develop AI-powered applications
+Cybersecurity Analyst,"Networking, Linux, Python, Security, Ethical Hacking",Bachelors degree,Protect systems and networks
+Cloud Engineer,"AWS, Azure, Linux, Docker, Python",Bachelors degree,Manage cloud infrastructure
+Business Analyst,"SQL, Excel, Power BI, Communication, Requirements Analysis",Bachelors degree,Analyze business needs and recommend solutions
