@@ -1,0 +1,45 @@
+
+AI-POWERED CAREER GUIDANCE SYSTEM
+MODEL EVALUATION REPORT
+================================
+
+Evaluation Dataset:
+Total Candidate Profiles: 10
+
+Evaluation Metrics:
+Top-1 Accuracy: 0.9000
+Top-3 Accuracy: 1.0000
+Macro Precision: 0.9333
+Macro Recall: 0.9000
+Macro F1-Score: 0.8933
+
+Classification Report:
+                           precision    recall  f1-score   support
+
+             Data Analyst       1.00      0.50      0.67         2
+           Data Scientist       0.67      1.00      0.80         2
+Machine Learning Engineer       1.00      1.00      1.00         2
+         Python Developer       1.00      1.00      1.00         2
+            Web Developer       1.00      1.00      1.00         2
+
+                 accuracy                           0.90        10
+                macro avg       0.93      0.90      0.89        10
+             weighted avg       0.93      0.90      0.89        10
+
+
+Confusion Matrix:
+                           Data Analyst  Data Scientist  Machine Learning Engineer  Python Developer  Web Developer
+Data Analyst                          1               1                          0                 0              0
+Data Scientist                        0               2                          0                 0              0
+Machine Learning Engineer             0               0                          2                 0              0
+Python Developer                      0               0                          0                 2              0
+Web Developer                         0               0                          0                 0              2
+
+Conclusion:
+The TF-IDF cosine similarity-based career recommendation
+system achieved 90% Top-1 Accuracy and 100% Top-3 Accuracy
+on the sample evaluation dataset.
+
+The evaluation dataset contains only 10 sample candidate
+profiles. Further validation using real candidate data
+is required.
