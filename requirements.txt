@@ -1,0 +1,9 @@
+
+pandas
+numpy
+scikit-learn
+nltk
+PyMuPDF
+joblib
+openai
+python-dotenv
